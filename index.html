@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>番茄钟</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+
+  <body>
+    <div class="app">
+      <div class="tomato">
+        <div class="stem"></div>
+        <div class="leaf left"></div>
+        <div class="leaf right"></div>
+        <div class="timer-ring">
+          <svg class="timer-svg" viewBox="0 0 200 200">
+            <circle class="timer-bg" cx="100" cy="100" r="90" />
+            <circle class="timer-progress" cx="100" cy="100" r="90" />
+          </svg>
+          <div class="timer-display">
+            <span class="time" id="time">25:00</span>
+            <span class="label" id="session-label">专注</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="btn primary" id="start-btn">开始</button>
+        <button class="btn" id="reset-btn">重置</button>
+      </div>
+
+      <div class="settings">
+        <div class="setting-item">
+          <span class="setting-label">专注时间</span>
+          <div class="setting-controls">
+            <button class="adjust-btn" id="work-minus">-</button>
+            <span class="setting-value" id="work-time">25</span>
+            <button class="adjust-btn" id="work-plus">+</button>
+          </div>
+        </div>
+        <div class="setting-item">
+          <span class="setting-label">休息时间</span>
+          <div class="setting-controls">
+            <button class="adjust-btn" id="break-minus">-</button>
+            <span class="setting-value" id="break-time">5</span>
+            <button class="adjust-btn" id="break-plus">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <span class="stat" id="stat-label">今日完成</span>
+        <span class="stat-value" id="completed-count">0</span>
+        <span class="stat">个番茄</span>
+      </div>
+    </div>
+  </body>
+</html>
